@@ -1,0 +1,10 @@
+{
+    "amparo": {
+        "salario": 1500000,
+        "fecha_ingreso": "2022-12-05"
+    },
+    "princesa_zafiro": {
+        "salario": 1700000,
+        "fecha_ingreso": "2022-12-04"
+    }
+}
